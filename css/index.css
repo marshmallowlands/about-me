@@ -6,8 +6,9 @@
 }
 
 #top-bar {
-    background-color: rgba(255, 255, 255, 0.6);
+    background-color: #19191999;
     backdrop-filter: blur(30px) saturate(200%);
+    border-bottom: 0.8px solid #ffffff3c;
 }
 
 #what-can-i-do {
